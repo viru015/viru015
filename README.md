@@ -31,25 +31,25 @@ I enjoy working on projects, experimenting with different technologies, and turn
 
 ## 🛠️ Tech Stack & Tools
 
-### Programming Languages
+### 💻 Programming Languages
 
-\<p>
+\<p align="left">
 &#x20; \<img src="[https://skillicons.dev/icons?i=java,kotlin,ts](https://skillicons.dev/icons?i=java,kotlin,ts)" />
 \</p>
 
-### Frameworks & Technologies
+### ⚡ Frameworks & Technologies
 
-\<p>
+\<p align="left">
 &#x20; \<img src="[https://skillicons.dev/icons?i=spring,react,vite,androidstudio,supabase](https://skillicons.dev/icons?i=spring,react,vite,androidstudio,supabase)" />
 \</p>
 
-### Databases & Development Tools
+### 🗄️ Databases & Development Tools
 
-\<p>
+\<p align="left">
 &#x20; \<img src="[https://skillicons.dev/icons?i=postgres,git,github,idea,vscode,linux](https://skillicons.dev/icons?i=postgres,git,github,idea,vscode,linux)" />
 \</p>
 
-### Technologies I've Worked With
+### 📋 Technologies I've Worked With
 
 | Technology         | Area                 |
 | ------------------ | -------------------- |
@@ -137,14 +137,7 @@ A civic-tech project developed for HackOUTR to improve how citizens submit and t
 
 ## 🤝 Connect With Me
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/viru015](https://github.com/viru015)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="YOUR_LINKEDIN_URL">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[https://github.com/viru015](https://github.com/viru015)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
 
 ---
 
