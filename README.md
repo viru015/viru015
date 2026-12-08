@@ -2,16 +2,26 @@
 
 ### 💻 Computer Science Student | Software Development | Technology Enthusiast
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Exploring+Software+Development;Building+Real+World+Projects;Interested+in+AI+%26+Emerging+Tech;Always+Learning+Something+New" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/B.Tech-CSE-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SOA-ITER-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Focus-Development-success?style=for-the-badge" />
-</p>
+  <a href="https://ashirvadsingh.pages.dev/">
+    <img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/ashirvad-kumar-singh-654390418/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/viru015">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="mailto:ashirvadsingh015@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+ 
+</div>
 
+---
+
+## 📬 Contact Me
+
+<!-- Write your contact message here -->
 ---
 
 ## 🚀 About Me
