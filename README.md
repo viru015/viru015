@@ -4,7 +4,7 @@
 
 <div align="center">
 
-  <a href="https://ashirvadsingh.pages.dev/">
+  <a href="https://ashirvadsingh.is-a.dev/">
     <img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/ashirvad-kumar-singh-654390418/">
