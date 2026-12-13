@@ -19,10 +19,6 @@
 
 ---
 
-## 📬 Contact Me
-
-<!-- Write your contact message here -->
----
 
 ## 🚀 About Me
 
@@ -78,40 +74,89 @@ I enjoy working on projects, experimenting with different technologies, and turn
 
 ## 💻 Featured Projects
 
-### 🔐 DigKey — Digital Wellbeing Application
 
-An Android application focused on personal digital wellbeing and distraction management.
+<h3>ELYQOR – AI Interview Preparation Platform</h3>
 
-- Focus session management
-- Application restrictions and blocking
-- Screen-time insights
-- Session history and recovery features
+<p>
+  An AI-powered interview preparation platform that helps users practise
+  interviews through text-based and live voice conversations.
+</p>
 
-**Technologies:** Kotlin, Jetpack Compose, Android
+<ul>
+  <li>AI-powered mock interviews with personalised feedback.</li>
+  <li>Live voice interviews using Gemini Live.</li>
+  <li>Interview configuration and camera preview.</li>
+  <li>AI-based interview scoring and evaluation.</li>
+  <li>Google Sign-In and email/password authentication.</li>
+</ul>
 
-### 🌐 DocBack — Full-Stack Application
+<p>
+  <b>Tech Stack:</b> React, TypeScript, Vite, Java 21, Spring Boot,
+  Python, FastAPI, PostgreSQL, NVIDIA AI, Gemini Live
+</p>
 
-A full-stack development project combining frontend and backend technologies.
+<p>
+  <a href="https://elyqor-frontend.onrender.com/">
+    <img src="https://img.shields.io/badge/Live_Demo-Visit-2ea44f?style=for-the-badge" />
+  </a>
+  <a href="https://github.com/viru015/ELYQOR">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
-- Frontend application using React and Vite
-- Backend development using Spring Boot
-- Database integration and persistence
-- API-based application architecture
 
-**Technologies:** Java, Spring Boot, React, TypeScript, PostgreSQL, Hibernate/JPA
 
-### 🏙️ CivicFix — Civic Complaint Management Platform
+<h3>Diskey – Personal Digital Wellbeing App</h3>
 
-A civic-tech project developed for HackOUTR to improve how citizens submit and track civic complaints.
+<p>
+  An Android application designed to help users manage smartphone usage,
+  reduce distractions and build healthier digital habits.
+</p>
 
-- Multilingual complaint submission
-- Photo evidence uploads
-- GPS location capture
-- Complaint tracking
-- Admin dashboard
-- Resolution verification
+<ul>
+  <li>App Lock and Device Lock features.</li>
+  <li>Focus Sessions and productivity tracking.</li>
+  <li>Screen-time insights and usage history.</li>
+  <li>Scheduled downtime and app restrictions.</li>
+  <li>Emergency bypass and recovery features.</li>
+</ul>
 
-**Technologies:** React, TypeScript, Supabase, OpenStreetMap
+<p>
+  <b>Tech Stack:</b> Kotlin, Jetpack Compose, Material 3,
+  Android SDK, Supabase, PostgreSQL
+</p>
+
+<p>
+  <a href="YOUR_DISKEY_REPOSITORY_URL">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<h3>DocBack – Document Management Platform</h3>
+
+<p>
+  A full-stack document management platform designed to simplify
+  document storage, organization, backup and recovery.
+</p>
+
+<ul>
+  <li>Centralized document management.</li>
+  <li>Document organization and search.</li>
+  <li>Backup and recovery functionality.</li>
+  <li>Document reminders and tracking.</li>
+  <li>Full-stack web application architecture.</li>
+</ul>
+
+<p>
+  <b>Tech Stack:</b> Java 21, Spring Boot, React, Vite,
+  PostgreSQL, Hibernate, JPA, Maven
+</p>
+
+<p>
+  <a href="https://doc-back-ubiq.vercel.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-Visit-2ea44f?style=for-the-badge" />
+  </a>
+</p>
 
 ---
 
